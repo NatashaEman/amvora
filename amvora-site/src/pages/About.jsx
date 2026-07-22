@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Container, Eyebrow, H } from "../components/ui.jsx";
+import { Container, Eyebrow, H } from "../components/ui";
 
 export default function About() {
   return (

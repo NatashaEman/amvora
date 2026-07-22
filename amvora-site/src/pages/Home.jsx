@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Sparkles, ArrowRight, Leaf, ShieldCheck, Truck, Heart } from "lucide-react";
 import { T } from "../styles/tokens.js";
-import { Container, Btn, Eyebrow, H, Photo, Stars } from "../components/ui.jsx";
+import { Container, Btn, Eyebrow, H, Photo, Stars } from "../components/ui";
 import ProductCard from "../components/ProductCard.jsx";
 import { PRODUCTS } from "../data/products.js";
 import { COLLECTIONS } from "../data/collections.js";

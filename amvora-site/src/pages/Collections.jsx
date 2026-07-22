@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Container, H, Photo } from "../components/ui.jsx";
+import { Container, H, Photo } from "../components/ui";
 import { COLLECTIONS } from "../data/collections.js";
 
 export default function Collections({ goCollection }) {

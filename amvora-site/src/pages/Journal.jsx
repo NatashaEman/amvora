@@ -1,5 +1,5 @@
 import { Leaf } from "lucide-react";
-import { Container, Eyebrow, H, Photo } from "../components/ui.jsx";
+import { Container, Eyebrow, H, Photo } from "../components/ui";
 import { T } from "../styles/tokens.js";
 import { JOURNAL } from "../data/journal.js";
 

@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Container, H } from "../components/ui.jsx";
+import { Container, H } from "../components/ui";
 import ProductCard from "../components/ProductCard.jsx";
 import { PRODUCTS } from "../data/products.js";
 

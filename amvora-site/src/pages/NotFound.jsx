@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Btn } from "../components/ui.jsx";
+import { Btn } from "../components/ui";
 
 export default function NotFound({ goTo }) {
   return (

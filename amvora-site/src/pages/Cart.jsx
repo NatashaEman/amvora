@@ -1,6 +1,6 @@
 import { Minus, Plus } from "lucide-react";
 import { T } from "../styles/tokens.js";
-import { Container, H, Btn } from "../components/ui.jsx";
+import { Container, H, Btn } from "../components/ui";
 
 export default function Cart({ items, subtotal, updateQty, goTo }) {
   return (

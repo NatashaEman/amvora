@@ -25,7 +25,7 @@ amvora-site/
     │   ├── siteFaqs.js
     │   └── systemPrompt.js    # Brand voice + catalog context for the AI chat
     ├── components/
-    │   ├── ui.jsx              # Shared building blocks: Container, Btn, H, Photo, Stars, Eyebrow
+    │   ├── ui              # Shared building blocks: Container, Btn, H, Photo, Stars, Eyebrow
     │   ├── Header.jsx
     │   ├── Footer.jsx
     │   ├── ProductCard.jsx
@@ -54,7 +54,7 @@ npm run dev
 ## Before this goes live
 
 1. **Swap the name** (see note above).
-2. **Real product photography** — every image is currently a gradient placeholder built from `<Photo />` in `ui.jsx`. Replace with `<img>` tags once you have real photos.
+2. **Real product photography** — every image is currently a gradient placeholder built from `<Photo />` in `ui`. Replace with `<img>` tags once you have real photos.
 3. **Payments** — `Checkout.jsx` is a concept page only. Wire in Stripe (or similar) to actually process orders.
 4. **AI chat endpoint** — `ChatWidget.jsx` calls `https://api.anthropic.com/v1/messages` directly from the browser, which is fine for prototyping inside Claude's artifact environment but exposes no API key issue there specifically because that environment injects it server-side. If you deploy this outside that environment, you'll need to proxy this call through your own backend so you don't expose an API key in client-side code.
 5. **SEO** — `index.html` has starter meta tags. Update `yourdomain.com` references once you have a real domain, and add a `sitemap.xml` + submit it to Google Search Console after deploying.

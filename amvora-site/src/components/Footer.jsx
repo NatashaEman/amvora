@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Container } from "./ui.jsx";
+import { Container } from "./ui";
 
 export default function Footer({ goTo }) {
   return (

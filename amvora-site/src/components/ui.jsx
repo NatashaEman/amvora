@@ -1,60 +1,125 @@
 import { Star } from "lucide-react";
 import { T } from "../styles/tokens.js";
 
+// Container
 export function Container({ children, style }) {
-  return <div style={{ maxWidth: 1160, margin: "0 auto", padding: "0 24px", ...style }}>{children}</div>;
+  return (
+    <div
+      style={{
+        maxWidth: 1160,
+        margin: "0 auto",
+        padding: "0 24px",
+        ...style,
+      }}
+    >
+      {children}
+    </div>
+  );
 }
 
-export function Btn({ children, onClick, variant = "solid", style, ...rest }) {
-  const base = {
-    fontFamily: "'Inter',sans-serif", fontWeight: 600, fontSize: 14.5, borderRadius: 999,
-    padding: "13px 28px", border: "1px solid transparent", display: "inline-flex",
-    alignItems: "center", gap: 8, justifyContent: "center",
-  };
+// Button
+export function Btn({
+  children,
+  onClick,
+  variant = "solid",
+  style,
+  ...rest
+}) {
   const variants = {
-    solid: { background: T.ink, color: T.paper },
-    outline: { background: "transparent", color: T.ink, borderColor: T.ink },
-    terracotta: { background: T.terracotta, color: T.paper },
+    solid: {
+      background: T.ink,
+      color: T.paper,
+      border: "none",
+    },
+    outline: {
+      background: "transparent",
+      color: T.ink,
+      border: `1px solid ${T.ink}`,
+    },
+    terracotta: {
+      background: T.terracotta,
+      color: T.paper,
+      border: "none",
+    },
   };
+
   return (
-    <button className="focusable" onClick={onClick} style={{ ...base, ...variants[variant], ...style }} {...rest}>
+    <button
+      onClick={onClick}
+      style={{
+        padding: "12px 24px",
+        borderRadius: "999px",
+        cursor: "pointer",
+        fontWeight: 600,
+        fontSize: 14,
+        ...variants[variant],
+        ...style,
+      }}
+      {...rest}
+    >
       {children}
     </button>
   );
 }
 
-export function Eyebrow({ children }) {
+// Heading
+export function H({ children, size = 36, style }) {
   return (
-    <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 12, letterSpacing: 2, textTransform: "uppercase", color: T.moss, fontWeight: 600, marginBottom: 12 }}>
-      {children}
-    </p>
-  );
-}
-
-export function H({ children, size = 30, style }) {
-  return (
-    <h2 style={{ fontFamily: "'Manrope',sans-serif", fontWeight: 700, fontSize: size, color: T.ink, letterSpacing: -0.5, ...style }}>
+    <h2
+      style={{
+        fontSize: size,
+        fontWeight: 700,
+        color: T.ink,
+        margin: 0,
+        ...style,
+      }}
+    >
       {children}
     </h2>
   );
 }
 
-export function Photo({ Icon, size = 40, tone = T.stone, height = 200 }) {
-  // Placeholder "lifestyle" panel — swap for real photography when available.
+// Small Label
+export function Eyebrow({ children }) {
   return (
-    <div style={{ position: "relative", height, borderRadius: 16, overflow: "hidden", background: `linear-gradient(135deg, ${tone}, ${T.paper})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ position: "absolute", width: height * 0.9, height: height * 0.9, borderRadius: "50%", background: "rgba(92,107,79,0.10)", top: -height * 0.3, right: -height * 0.2 }} />
-      <div style={{ position: "absolute", width: height * 0.6, height: height * 0.6, borderRadius: "50%", background: "rgba(188,122,85,0.10)", bottom: -height * 0.2, left: -height * 0.15 }} />
-      <Icon size={size} color={T.moss} strokeWidth={1.2} style={{ position: "relative" }} />
+    <p
+      style={{
+        color: T.terracotta,
+        textTransform: "uppercase",
+        letterSpacing: 2,
+        fontWeight: 700,
+        fontSize: 12,
+        marginBottom: 12,
+      }}
+    >
+      {children}
+    </p>
+  );
+}
+
+// Product Image Placeholder
+export function Photo({ Icon, height = 180 }) {
+  return (
+    <div
+      style={{
+        height,
+        background: "#f5f5f5",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+      }}
+    >
+      {Icon ? <Icon size={48} /> : "Image"}
     </div>
   );
 }
 
-export function Stars({ n }) {
+// Star Rating
+export function Stars({ count = 5 }) {
   return (
-    <div style={{ display: "flex", gap: 2 }}>
-      {Array.from({ length: 5 }).map((_, i) => (
-        <Star key={i} size={13} fill={i < n ? T.terracotta : "none"} color={T.terracotta} />
+    <div style={{ display: "flex", gap: 4 }}>
+      {[...Array(count)].map((_, i) => (
+        <Star key={i} size={16} fill="gold" color="gold" />
       ))}
     </div>
   );

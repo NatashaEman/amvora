@@ -1,5 +1,5 @@
 import { T } from "../styles/tokens.js";
-import { Container, H, Btn } from "../components/ui.jsx";
+import { Container, H, Btn } from "../components/ui";
 
 export default function Checkout({ items, subtotal, goTo }) {
   return (

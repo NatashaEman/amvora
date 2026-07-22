@@ -1,6 +1,6 @@
 import { ShoppingBag, Search, Menu, X } from "lucide-react";
 import { T } from "../styles/tokens.js";
-import { Container } from "./ui.jsx";
+import { Container } from "./ui";
 
 export default function Header({
   page, goTo, cartCount, menuOpen, setMenuOpen,

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { T } from "../styles/tokens.js";
-import { Container, Eyebrow, H, Btn } from "../components/ui.jsx";
+import { Container, Eyebrow, H, Btn } from "../components/ui";
 
 export default function Contact() {
   const [sent, setSent] = useState(false);

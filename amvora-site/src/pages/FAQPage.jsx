@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { T } from "../styles/tokens.js";
-import { Container, Eyebrow, H } from "../components/ui.jsx";
+import { Container, Eyebrow, H } from "../components/ui";
 import { SITE_FAQS } from "../data/siteFaqs.js";
 
 export default function FAQPage() {
